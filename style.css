@@ -16,8 +16,10 @@ body {
     height: auto;
 }
 #desc {
-    max-width: 70%;
+    width: 70%;
+    max-width: 700px;
     margin: 0 auto;
+    overflow-wrap: break-word;
     scale: 1.5;
 }
 
@@ -27,5 +29,5 @@ a {
     transition: color 0.3s ease;
 }
 a:hover {
-    color: rgb(255, 246, 230);
+    color: rgb(255, 204, 109);
 }
